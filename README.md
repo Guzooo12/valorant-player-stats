@@ -58,13 +58,15 @@ VALORANT_API_KEY=SUA_CHAVE_DE_API_AQUI
 
 ## Estrutura do Projeto
 
+```text
 ├── main.py
 ├── api
-│ └── valorant_api.py
+│   └── valorant_api.py
 ├── services
-│ └── estatisticas.py
+│   └── estatisticas.py
 ├── requirements.txt
 └── README.md
+```
 
 ## Considerações Finais
 
